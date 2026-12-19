@@ -182,6 +182,16 @@ Social: 1080×1350 px para retrato 4:5; margem de 80 px; uma ideia principal; ma
 
 E-mail: largura de até 600 px, margem interna de 32 px desktop e 24 px mobile, corpo de 16/24 px, um CTA, fonte Arial de fallback, imagens com alt e tabelas de apresentação. O [modelo local](examples/email.html) é visual e não envia e-mail. Preservar placeholders e ligar a eventos reais antes de usar; QA em Gmail e Outlook ainda é necessário.
 
+## Redes sociais
+
+- Fundo claro ou azul `#2d2cff`, foto em arco, arcos do símbolo, palavra principal gigante com faixa e Poppins. Identidade própria, sem copiar o layout de outra marca.
+- Fotos brasileiras, de igreja de bairro e de igreja moderna. Contexto evangélico, sem crucifixo, santo, vitral ou arco católico; revisar paredes em foto gerada por IA.
+- Natal em vermelho e Ano Novo em dourado, com elementos desfocados.
+- Texto em PT-BR, sem travessão, hashtag, depoimento ou número inventado. Exemplo inventado leva `*Dados fictícios` pequeno no rodapé.
+- Post, carrossel e anúncio em 1080 x 1350; reels e stories em 1080 x 1920, com a base livre para os controles do Instagram.
+
+Exemplos visuais no catálogo, menu Redes sociais.
+
 ## Integração e governança
 
 [Guia de integração](docs/shadcn.md). Atualizar tokens primeiro, depois componentes, depois superfícies. Registrar decisões novas e impacto em consumidores. Evitar um wrapper para cada componente: as variantes do próprio shadcn e tokens resolvem o tema.
